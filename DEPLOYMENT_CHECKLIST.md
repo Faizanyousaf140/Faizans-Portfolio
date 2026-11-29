@@ -114,3 +114,12 @@ Production EmailJS/PostHog settings and a real EmailJS delivery check remain out
 - [x] Awakened the two Streamlit demos and completed real smoke inference: Neural Storyteller generated greedy and beam captions for a QA image; the Urdu chatbot returned a non-empty reply. Neither produced Python exceptions or browser runtime errors. Reported evaluation scores were not rerun.
 - [ ] Owner-side hosting follow-up: DCGAN/WGAN-GP and CycleGAN restart requests returned Hugging Face's free-CPU quota error. Resolve the hosting quota or choose which Spaces to keep running; no paid hardware or pauses of other apps were applied.
 - [ ] After resolving the quota, confirm inference for the blocked DCGAN/WGAN-GP and CycleGAN Spaces. ScribeLens, DDPM and Pix2Pix interfaces also rendered successfully; their inference was not exercised during this portfolio update.
+
+## Deaimer publication, Medium posts and project images - 29 November 2026
+
+- [x] Added the fourth Deaimer perspective, its 26 November date, original cover and PDF action. Verified the download returns HTTP 200 and an actual PDF.
+- [x] Added all five posts from the supplied primary Medium profile with original publication dates and direct links. Included MAE/loan write-ups on their project cards and the profile in Person metadata.
+- [x] Added supplied MAE, captioning-interface, caption-example and Urdu prototype screenshots, optimized as WebP with source provenance and no additional cropping. Archived the replaced Urdu illustration locally.
+- [x] Added an expandable caption example and adapted the Deaimer card grid and cover sizing for four articles. Preserved light/dark themes, project counts and the Next.js/TypeScript architecture.
+- [x] Lint, TypeScript and production build pass; dependency inputs are unchanged.
+- [x] Chromium checks at 1440/768/390/320 pixels in both themes verify four Deaimer articles, five dated Medium posts, all supplied screenshots, keyboard-operated caption example, image tabs, archive/filter behavior, identity metadata and unchanged CV bytes. No overflow or runtime errors; simulated image-failure recovery passes.

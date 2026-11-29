@@ -25,7 +25,9 @@ ScribeLens and DDPM use the owner's actual application screenshots, including ex
 
 Free-hosted demos can sleep or be limited by the host's CPU quota; cards explain startup and retain source/evidence links. A running interface is not treated as proof that model inference was independently tested. See the dated audit for observed hosting limits.
 
-At Deaimer, I work on coding-task preparation, Docker/Linux harnesses, tool calling, reference solutions, automated verification and failure analysis. Models worked with include GPT-6 Astra, GPT-5.6 Sol, Claude Opus 5, Opus 5.5 and Sonnet 5.5; tools include Codex and Claude Code. The role describes contributions through training/evaluation tasks and harnesses. Three published Deaimer research perspectives are linked with their PDFs.
+At Deaimer, I work on coding-task preparation, Docker/Linux harnesses, tool calling, reference solutions, automated verification and failure analysis. Models worked with include GPT-6 Astra, GPT-5.6 Sol, Claude Opus 5, Opus 5.5 and Sonnet 5.5; tools include Codex and Claude Code. The role describes contributions through training/evaluation tasks and harnesses. Four published Deaimer research perspectives are linked with their PDFs, including the 26 November 2026 article on cooperation with unseen teammates.
+
+The writing section also links the five posts on the owner's primary Medium profile: masked autoencoders (10 March 2026), loan approval, customer segmentation, student performance and Superstore sales analysis (July 2025). The MAE and loan project cards link their corresponding write-ups. Deaimer perspectives and personal project tutorials are labeled separately.
 
 ## Stack and development
 
@@ -67,7 +69,7 @@ PostHog runs only in production when configured. Autocapture and session recordi
 - `public/images/faizan-blue-portrait.webp`: the owner's supplied blue-background portrait, optimized to 52 KB and served responsively by Next.js, with metadata removed. The original photo is unchanged.
 - `public/education/fast-nuces.webp`: official campus-hosted NUCES logo.
 - `public/certificates/`: four Coursera certificates, two internship documents and the HEC result. The public Digital Genei letter has personal phone/email/address redacted; the HEC preview omits the CNIC. Original local documents are unchanged.
-- `public/projects/`: supplied application screenshots (including ScribeLens and DDPM), an actual AI Knowledge OS frontend preview, labeled overview illustrations from the old portfolio, a repository-sourced GAN training comparison and one labeled BERT concept illustration. Superseded VLM/DDPM concepts are retained in ignored local storage. Sources, prompts and output paths are in [docs/asset-provenance.json](docs/asset-provenance.json).
+- `public/projects/`: supplied application screenshots (including ScribeLens, DDPM, MAE/ViT, Neural Storyteller and the Urdu Gradio prototype), an actual AI Knowledge OS frontend preview, labeled overview illustrations from the old portfolio, a repository-sourced GAN training comparison and one labeled BERT concept illustration. Neural Storyteller includes an expandable owner-supplied caption example. Superseded VLM/DDPM concepts and the former Urdu illustration are retained in ignored local storage. Sources, prompts and output paths are in [docs/asset-provenance.json](docs/asset-provenance.json).
 
 - `public/companies/` and `public/research/`: Deaimer logo and original article covers.
 - `public/Faizan_Yousaf_Software_Engineer.pdf`: reviewed one-page CV, reconciled with the site on 23 November 2026. It balances AI/ML and full-stack development with agentic AI, tool calling and coding-agent evaluation experience. It uses the confirmed Deaimer title, certificate dates and concurrent part-time context, and retains the owner's approved phone number. `/resume.pdf` is a compatibility URL with identical bytes.

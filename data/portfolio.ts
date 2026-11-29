@@ -24,6 +24,7 @@ export interface Project {
   demoNote?: string;
   additionalDemos?: { label: string; url: string }[];
   article?: string;
+  sample?: { image: PortfolioImage; caption: string };
   image?: PortfolioImage;
   imageKind?: 'screenshot' | 'concept' | 'illustration' | 'training';
   attribution?: string;
@@ -43,6 +44,7 @@ export const profile = {
   github: 'https://github.com/Faizanyousaf140',
   linkedin: 'https://www.linkedin.com/in/faizan-yousaf1/',
   huggingface: 'https://huggingface.co/Faizan11112/spaces',
+  medium: 'https://medium.com/@faizanyousaf140',
   resume: '/Faizan_Yousaf_Software_Engineer.pdf',
   bio: 'I build full-stack applications and AI/ML systems, from Next.js interfaces and Python APIs to NLP, retrieval and model fine-tuning. At Deaimer, I also contribute coding tasks and evaluation harnesses for AI agents.',
 };
@@ -146,11 +148,11 @@ export const projects: Project[] = [
     github: 'https://github.com/Faizanyousaf140/Conversational-Chatbot-in-Urdu',
     demo: 'https://conversational-urdu-chatbot.streamlit.app/',
     demoLabel: 'Urdu chat demo',
-    demoNote: 'Streamlit may show an inactivity screen. Select “Yes, get this app back up!” and allow the model to load.',
+    demoNote: 'The screenshot shows the Gradio prototype; the linked Streamlit demo may need waking after inactivity.',
     article: 'https://medium.com/@f223875/building-an-urdu-conversational-chatbot-from-scratch-transformer-with-multi-head-attention-e8dc686aacdd',
     attribution: 'Built with Muhammad Ahmad Nadeem · supervised by Muhammad Usama',
     evaluation: { value: 'Reported BLEU: 19.8 · ROUGE-L: 43.5', detail: 'Author-reported small-dataset evaluation: chrF 46.4, perplexity 27.8 and human evaluation 3.7/5. These are reported project results, not a new evaluation run.', url: 'https://medium.com/@f223875/building-an-urdu-conversational-chatbot-from-scratch-transformer-with-multi-head-attention-e8dc686aacdd' },
-    image: { src: '/projects/urdu-chatbot.webp', width: 1200, height: 800 }, imageKind: 'illustration', visual: 'nlp',
+    image: { src: '/projects/urdu-transformer-demo.webp', width: 979, height: 317, alt: 'Urdu Transformer Gradio prototype showing right-to-left input and a generated Urdu reply' }, imageKind: 'screenshot', visual: 'nlp',
   },
   {
     slug: 'bert-feedback-classifier', name: 'BERT Feedback Classifier', eyebrow: 'NLP / MODEL FINE-TUNING',
@@ -209,15 +211,19 @@ export const projects: Project[] = [
     demoNote: 'Streamlit may show an inactivity screen. Select “Yes, get this app back up!” and allow the model to load.',
     article: 'https://medium.com/@f223875/neural-storyteller-image-captioning-with-seq2seq-resnet50-lstm-bfd486146d8d',
     evaluation: { value: 'Beam BLEU-4: 0.1648', detail: 'Repository-reported Flickr30k results: greedy BLEU-4 0.1493; beam search (k=3) precision 0.5859, recall 0.1546 and F1 0.2446.', url: 'https://github.com/Faizanyousaf140/neural-storyteller-image-captioning-seq2seq/blob/main/README.md' },
+    image: { src: '/projects/neural-storyteller.webp', width: 1600, height: 620, alt: 'Neural Storyteller Streamlit interface with image upload, greedy and beam decoding controls, and its loaded model status' }, imageKind: 'screenshot',
+    sample: { image: { src: '/projects/neural-storyteller-example.webp', width: 617, height: 519, alt: 'Owner-supplied beam-search caption example for a brown and white dog running through a field' }, caption: 'Owner-supplied beam-search (k=3) example from the project write-up.' },
     visual: 'vision',
   },
   {
     slug: 'masked-autoencoder', name: 'Masked Autoencoder / ViT', eyebrow: 'SELF-SUPERVISED / VISION',
     category: 'Computer Vision', status: 'Completed',
     description: 'Self-supervised visual representation learning by reconstructing masked image patches.',
-    detail: 'A PyTorch MAE implementation on TinyImageNet using an asymmetric Vision Transformer encoder–decoder, random patch masking, mixed precision and reconstruction loss.',
+    detail: 'A PyTorch MAE on TinyImageNet with an asymmetric ViT encoder–decoder, 16 × 16 patches and 75% masking. Trains with masked-patch MSE and mixed precision; the interface compares the original, masked input and reconstruction, with per-image PSNR/SSIM.',
     stack: ['PyTorch', 'Vision Transformers', 'MAE', 'TinyImageNet'],
-    github: 'https://github.com/Faizanyousaf140/mae-vit-self-supervised-image-representation', visual: 'vision',
+    github: 'https://github.com/Faizanyousaf140/mae-vit-self-supervised-image-representation',
+    article: 'https://medium.com/@faizanyousaf140/seeing-the-unseen-learning-image-representations-with-masked-autoencoders-90c458ae155f',
+    image: { src: '/projects/mae-vit-reconstruction.webp', width: 1600, height: 694, alt: 'MAE and ViT application displaying an original cricket photograph, 75 percent masked patches, reconstructed image and per-image metrics' }, imageKind: 'screenshot', visual: 'vision',
   },
   {
     slug: 'urdu-roman-translation', name: 'Urdu → Roman Urdu Translation', eyebrow: 'NLP / SEQUENCE MODELING',
@@ -235,6 +241,7 @@ export const projects: Project[] = [
     detail: 'Handles missing values, encodes features and compares scikit-learn classifiers with cross-validation and hyperparameter search; includes Streamlit and CLI prediction interfaces.',
     stack: ['Python', 'Pandas', 'Scikit-learn', 'Streamlit'],
     github: 'https://github.com/Faizanyousaf140/Loan-Approval-Predictor-App',
+    article: 'https://medium.com/@faizanyousaf140/from-data-to-decisions-building-a-loan-approval-predictor-with-machine-learning-streamlit-dcc9f1d0d4a6',
     image: { src: '/projects/loan-approval.webp', width: 1400, height: 933 }, imageKind: 'illustration', visual: 'triage',
   },
   {
@@ -281,7 +288,7 @@ export const experience: Experience[] = [
       'Build Docker/Linux test harnesses, reference solutions and automated verifiers.',
       'Work with GPT and Claude models, Codex and Claude Code on agent workflows, tool calling, debugging and failure analysis.',
       'Investigate model-generated defects, edge cases and regressions with reproducible evidence.',
-      'Write research perspectives on AI oversight, world-model reliability and post-quantum cryptography.',
+      'Write research perspectives on AI oversight, multi-agent coordination, world-model reliability and post-quantum cryptography.',
     ],
   },
   {
@@ -308,6 +315,14 @@ export const experience: Experience[] = [
 
 export const research = [
   {
+    slug: 'beyond-self-play',
+    title: 'Beyond Self-Play: Can Reinforcement-Learning Agents Coordinate with Teammates They Have Never Met?',
+    topic: 'Cooperative Multi-Agent RL', date: '2026-11-26',
+    description: 'Partner generalization, changing team composition and coordination conventions, with a proposed Partner-Shift Stress Test for cooperative multi-agent RL.',
+    url: 'https://www.deaimer.com/research/beyond-self-play-can-reinforcement-learning-agents-coordinat-3b925580',
+    image: '/research/beyond-self-play.webp',
+  },
+  {
     slug: 'quantum-migration',
     title: 'The Quantum Migration Problem: Can the World Replace Its Cryptography Before It Becomes Obsolete?',
     topic: 'Security & Cryptography', date: '2026-11-03',
@@ -330,6 +345,44 @@ export const research = [
     description: 'The gap between growing AI autonomy, effective human oversight and accountability for real-world decisions.',
     url: 'https://www.deaimer.com/research/the-race-with-no-finish-line-f6364920',
     image: '/research/agi-oversight.webp',
+  },
+];
+
+export const mediumWriting = [
+  {
+    slug: 'seeing-the-unseen',
+    title: 'Seeing the Unseen: Learning Image Representations with Masked Autoencoders',
+    topic: 'Self-supervised learning', date: '2026-03-10',
+    description: 'Masked image reconstruction with an asymmetric Vision Transformer encoder–decoder, patch masking and a visual comparison interface.',
+    url: 'https://medium.com/@faizanyousaf140/seeing-the-unseen-learning-image-representations-with-masked-autoencoders-90c458ae155f',
+  },
+  {
+    slug: 'loan-approval-writeup',
+    title: 'From Data to Decisions: Building a Loan Approval Predictor with Machine Learning & Streamlit',
+    topic: 'Applied machine learning', date: '2025-07-18',
+    description: 'Data preparation, classifier comparison and deployment through Streamlit and command-line prediction interfaces.',
+    url: 'https://medium.com/@faizanyousaf140/from-data-to-decisions-building-a-loan-approval-predictor-with-machine-learning-streamlit-dcc9f1d0d4a6',
+  },
+  {
+    slug: 'mall-customer-segmentation',
+    title: 'Mall Customer Segmentation using K-Means Clustering — A Complete Hands-On Guide with Business Insights',
+    topic: 'Unsupervised learning', date: '2025-07-17',
+    description: 'Feature scaling, cluster selection with elbow and silhouette scores, PCA visualization and interpretation of customer segments.',
+    url: 'https://medium.com/@faizanyousaf140/%EF%B8%8F-mall-customer-segmentation-using-k-means-clustering-a-complete-hands-on-guide-with-business-7ceaa0e2908b',
+  },
+  {
+    slug: 'student-performance',
+    title: 'Predicting Student Performance Using Machine Learning: A Visual & Interactive Approach',
+    topic: 'Classification & interpretation', date: '2025-07-15',
+    description: 'Logistic-regression and decision-tree baselines, exploratory visuals and interpretable evaluation on a student-performance dataset.',
+    url: 'https://medium.com/@faizanyousaf140/predicting-student-performance-using-machine-learning-a-visual-interactive-approach-aac8ef785b16',
+  },
+  {
+    slug: 'superstore-sales',
+    title: 'What I Learned from Analyzing Superstore Sales Data',
+    topic: 'Exploratory data analysis', date: '2025-07-13',
+    description: 'Lessons from exploring retail sales data and communicating business patterns through visual summaries.',
+    url: 'https://medium.com/@faizanyousaf140/%EF%B8%8F-what-i-learned-from-analyzing-superstore-sales-data-0d1696d5f794',
   },
 ];
 

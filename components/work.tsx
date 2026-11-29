@@ -22,6 +22,15 @@ function ProjectEvaluation({ project }: { project: Project }) {
   return <div className="project-evaluation"><strong>{project.evaluation.value}</strong><p>{project.evaluation.detail}</p><a href={project.evaluation.url} target="_blank" rel="noopener noreferrer" aria-label={`Evaluation evidence: ${project.name}`}>Read evaluation evidence</a></div>;
 }
 
+function ProjectSample({ project }: { project: Project }) {
+  if (!project.sample) return null;
+  return <details className="project-sample">
+    <summary>View example output</summary>
+    <ProjectArt project={{ ...project, name: `${project.name} example`, image: project.sample.image, imageKind: 'screenshot' }}/>
+    <p>{project.sample.caption}</p>
+  </details>;
+}
+
 function FeaturedProject({ project, index }: { project: Project; index: number }) {
   return <article className={`featured-card ${index === 0 ? 'featured-wide' : ''}`}>
     <ProjectArt project={project} large wide={index === 0} />
@@ -47,6 +56,7 @@ function CompactProject({ project }: { project: Project }) {
       <p>{project.description}</p>
       {project.attribution && <p className="project-attribution">{project.attribution}</p>}
       <details className="project-notes"><summary>Implementation notes</summary><p>{project.detail}</p></details>
+      <ProjectSample project={project}/>
       <ProjectEvaluation project={project}/>
       <div className="tech-list tech-list-small">{project.stack.slice(0, 4).map(t => <span key={t}>{t}</span>)}</div>
       <ProjectActions project={project}/>

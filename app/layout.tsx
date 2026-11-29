@@ -33,7 +33,7 @@ const person = {
   image: new URL('/images/faizan-blue-portrait.webp', siteUrl).href,
   jobTitle: profile.jobTitle,
   description: profile.bio,
-  sameAs: [profile.github, profile.linkedin, profile.huggingface],
+  sameAs: [profile.github, profile.linkedin, profile.huggingface, profile.medium],
   worksFor: { '@type': 'Organization', name: 'Deaimer', url: 'https://www.deaimer.com/' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'FAST National University of Computer and Emerging Sciences', url: 'https://nu.edu.pk/' },
   knowsAbout: ['Machine learning', 'Full-stack software engineering', 'Natural language processing', 'LLM applications', 'Computer vision', 'Model fine-tuning', 'Retrieval-augmented generation', 'Coding-agent evaluation', 'Evaluation harnesses'],

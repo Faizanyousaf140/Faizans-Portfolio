@@ -34,16 +34,80 @@
         "source": "RAG.png"
       },
       {
-        "path": "public/projects/urdu-chatbot.webp",
-        "source": "Conversational chatbot.png"
-      },
-      {
         "path": "public/projects/urdu-translation.webp",
         "source": "NMT urdu to roman urdu.png"
       }
     ]
   },
   "sourcedAssets": [
+    {
+      "path": "public/projects/mae-vit-reconstruction.webp",
+      "source": "Owner-supplied MAE/ViT screenshot, matched to Screenshot 2026-03-08 195033.png",
+      "sourceDimensions": [
+        1862,
+        808
+      ],
+      "outputDimensions": [
+        1600,
+        694
+      ],
+      "description": "Actual MAE interface with source photograph, masked input, reconstruction and per-image metrics. WebP quality 90, 85086 bytes. Resize/format conversion only, no additional cropping or generated content. Pictured PSNR/SSIM describe one example, not an independently reproduced dataset benchmark."
+    },
+    {
+      "path": "public/projects/neural-storyteller.webp",
+      "source": "Owner-supplied captioning interface screenshot, matched to Screenshot 2026-02-14 185613.png",
+      "sourceDimensions": [
+        1870,
+        725
+      ],
+      "outputDimensions": [
+        1600,
+        620
+      ],
+      "description": "Actual Streamlit interface with upload and decoding settings and loaded-model status. WebP quality 90, 40880 bytes. Full source screenshot preserved."
+    },
+    {
+      "path": "public/projects/neural-storyteller-example.webp",
+      "source": "https://cdn-images-1.medium.com/max/617/0*VmEXnOtwDy8ugb5k",
+      "article": "https://medium.com/@f223875/neural-storyteller-image-captioning-with-seq2seq-resnet50-lstm-bfd486146d8d",
+      "sourceDimensions": [
+        617,
+        519
+      ],
+      "outputDimensions": [
+        617,
+        519
+      ],
+      "description": "Exact owner-supplied example also published in the project article: a dog photograph and beam-search caption. Retrieved through the public Medium RSS feed. WebP quality 90, 40366 bytes; no cropping, watermark removal or generated additions."
+    },
+    {
+      "path": "public/projects/urdu-transformer-demo.webp",
+      "source": "https://cdn-images-1.medium.com/max/979/1*NfCRVUtbq1z1I4JdPkEC2g.png",
+      "article": "https://medium.com/@f223875/building-an-urdu-conversational-chatbot-from-scratch-transformer-with-multi-head-attention-e8dc686aacdd",
+      "sourceDimensions": [
+        979,
+        317
+      ],
+      "outputDimensions": [
+        979,
+        317
+      ],
+      "description": "Exact owner-supplied Gradio prototype screenshot, retrieved from the public article RSS feed at original resolution. WebP quality 90, 26606 bytes. The project note distinguishes this prototype from the current Streamlit demo."
+    },
+    {
+      "path": "public/research/beyond-self-play.webp",
+      "source": "https://pub-d071a8843e9c4ad99ec2829ac9d2c499.r2.dev/research/1795678611926-pt62hc.jpg",
+      "article": "https://www.deaimer.com/research/beyond-self-play-can-reinforcement-learning-agents-coordinat-3b925580",
+      "sourceDimensions": [
+        1080,
+        1080
+      ],
+      "outputDimensions": [
+        900,
+        900
+      ],
+      "description": "Original illustration from the Deaimer article published 26 November 2026. WebP quality 90, 58924 bytes, preserving the complete square cover. Article and PDF were verified publicly."
+    },
     {
       "path": "public/projects/scribelens-vlm.webp",
       "source": "Owner-supplied ScribeLens screenshot, matched to Screenshot 2026-06-18 210642.png",
@@ -116,6 +180,13 @@
       "formerPath": "public/projects/diffusion-concept.webp",
       "localArchive": "local-only/retired-project-concepts-2026-11-29/diffusion-concept.webp",
       "reason": "Replaced by the actual application screenshot supplied by the owner; original concept preserved locally."
+    }
+  ],
+  "retiredAssets": [
+    {
+      "formerPath": "public/projects/urdu-chatbot.webp",
+      "localArchive": "local-only/replaced-project-previews-2026-11-29/urdu-chatbot.webp",
+      "reason": "Replaced by the owner-supplied actual Gradio prototype screenshot."
     }
   ]
 }
