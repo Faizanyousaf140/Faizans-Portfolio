@@ -180,6 +180,9 @@ button { cursor: pointer; }
 .project-image-link { display: block; cursor: zoom-in; }
 .project-image-link:focus-visible { outline-offset: -3px; }
 .project-art .project-screenshot { display: block; width: 100%; height: auto; padding: 0; }
+.project-image-unavailable { min-height: 180px; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; background: var(--panel-2); color: var(--text); }
+.project-image-unavailable p { margin: 0; font-size: 1rem; color: var(--muted); }
+.project-image-unavailable a { color: var(--accent); font-size: 1rem; text-decoration: underline; text-underline-offset: 4px; }
 .art-image-caption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; padding: 15px 18px; background: var(--caption-bg); border-bottom: 1px solid var(--line); }
 .art-image-description { display: flex; flex-direction: column; gap: 4px; }
 .art-image-description small { color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .08em; }

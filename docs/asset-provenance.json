@@ -1,10 +1,16 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "profilePortrait": {
     "path": "public/images/faizan-blue-portrait.webp",
     "source": "Owner's faizan_Bg_blue.png, matching the attached blue-background portrait",
-    "sourceDimensions": [1230, 1278],
-    "outputDimensions": [1000, 1039],
+    "sourceDimensions": [
+      1230,
+      1278
+    ],
+    "outputDimensions": [
+      1000,
+      1039
+    ],
     "optimization": "WebP quality 87, 52248 bytes; EXIF metadata omitted. Resize and format conversion only; appearance and blue background preserved. The preceding portrait is backed up in ignored local-only/."
   },
   "generatedConcepts": {
@@ -13,16 +19,8 @@
     "purpose": "Editorial concepts, separate from real application screenshots and model training outputs.",
     "assets": [
       {
-        "path": "public/projects/doc2markdown-concept.webp",
-        "prompt": "Create one polished widescreen 3:2 conceptual editorial cover for a software engineer's portfolio project called Document-to-Markdown VLM. Use case: stylized-concept. Depict a sculptural stack of ivory document sheets with abstract page layouts transforming through a translucent jade optical prism into neat structured text blocks. Dark forest-green background, ivory, lime and muted jade accents, soft studio light, tactile paper and frosted glass, refined technical editorial art. Spacious clean composition and a calm premium feeling, strong central silhouette readable at 400px wide. No words, no letters, no numbers, no logos, no UI, no watermark. This is conceptual artwork, not a screenshot or actual model output. Leave lower 15 percent quiet for a caption added by the website."
-      },
-      {
         "path": "public/projects/bert-feedback-concept.webp",
         "prompt": "Use case: stylized-concept. Generate one polished widescreen 3:2 conceptual editorial illustration for a software engineering portfolio project, BERT Customer Feedback Classifier. A cluster of tactile ivory speech-bubble tiles with abstract embossed text lines flows toward three orderly translucent glass trays in soft jade, amber and muted coral, suggesting positive, neutral and negative sentiment. Dark forest-green studio background; refined lime accents matching a premium green editorial portfolio, gentle cinematic light and pleasing depth. Strong centered composition legible as a small web card, leave lower 15 percent quiet. No actual letters, words, numbers, logos, labels, interface or watermark. This is conceptual artwork, not a screenshot, not a chart of model results."
-      },
-      {
-        "path": "public/projects/diffusion-concept.webp",
-        "prompt": "Use case: stylized-concept. Create a polished widescreen 3:2 conceptual editorial illustration for a portfolio project implementing a Denoising Diffusion Probabilistic Model. Show six sculptural square glass tiles sweeping through space from left to right: chaotic ivory and jade particle noise gradually resolves into the same simple smooth abstract face sculpture, entirely stylized and non-photorealistic. Dark forest-green background, ivory, muted jade and lime details, soft premium studio lighting, gentle depth, restrained scientific editorial aesthetic. Composition legible at small web-card sizes, leave lower 15 percent calm. No text, numbers, graphs, logos, watermark or software interface. Clearly an illustration of the denoising idea, never actual training results."
       }
     ],
     "optimization": "1200px-wide WebP, quality 85; metadata removed. Original generated PNGs retained outside the repository."
@@ -31,12 +29,47 @@
     "displayLabel": "PROJECT ILLUSTRATION",
     "purpose": "Overview artwork retained from the owner's old portfolio; illustrative interfaces and pictured numbers are not presented as live screenshots or measured model results.",
     "assets": [
-      { "path": "public/projects/clinical-rag.webp", "source": "RAG.png" },
-      { "path": "public/projects/urdu-chatbot.webp", "source": "Conversational chatbot.png" },
-      { "path": "public/projects/urdu-translation.webp", "source": "NMT urdu to roman urdu.png" }
+      {
+        "path": "public/projects/clinical-rag.webp",
+        "source": "RAG.png"
+      },
+      {
+        "path": "public/projects/urdu-chatbot.webp",
+        "source": "Conversational chatbot.png"
+      },
+      {
+        "path": "public/projects/urdu-translation.webp",
+        "source": "NMT urdu to roman urdu.png"
+      }
     ]
   },
   "sourcedAssets": [
+    {
+      "path": "public/projects/scribelens-vlm.webp",
+      "source": "Owner-supplied ScribeLens screenshot, matched to Screenshot 2026-06-18 210642.png",
+      "sourceDimensions": [
+        976,
+        583
+      ],
+      "outputDimensions": [
+        976,
+        583
+      ],
+      "description": "Real ScribeLens interface showing the source document, extracted Markdown and source-output panel. WebP quality 90, 41108 bytes; full screenshot preserved, with no generated content or cropping."
+    },
+    {
+      "path": "public/projects/ddpm-face-generator.webp",
+      "source": "Owner-supplied DDPM screenshot, matched to DDPM.png",
+      "sourceDimensions": [
+        1420,
+        688
+      ],
+      "outputDimensions": [
+        1420,
+        688
+      ],
+      "description": "Real DDPM Face Generator interface showing a generated sample and five intermediate denoising stages. WebP quality 90, 139272 bytes; full screenshot preserved, with no generated additions or cropping."
+    },
     {
       "path": "public/projects/ai-knowledge-os-preview.webp",
       "source": "https://ai-knowledge-os.vercel.app/",
@@ -71,6 +104,18 @@
       "path": "public/certificates/skillify-zone-internship.webp",
       "source": "Owner's old portfolio asset: skiillify zone internship.jpg",
       "description": "Completion certificate, 10 July–10 August 2025."
+    }
+  ],
+  "retiredConcepts": [
+    {
+      "formerPath": "public/projects/doc2markdown-concept.webp",
+      "localArchive": "local-only/retired-project-concepts-2026-11-29/doc2markdown-concept.webp",
+      "reason": "Replaced by the actual application screenshot supplied by the owner; original concept preserved locally."
+    },
+    {
+      "formerPath": "public/projects/diffusion-concept.webp",
+      "localArchive": "local-only/retired-project-concepts-2026-11-29/diffusion-concept.webp",
+      "reason": "Replaced by the actual application screenshot supplied by the owner; original concept preserved locally."
     }
   ]
 }

@@ -6,6 +6,7 @@ export interface PortfolioImage {
   src: string;
   width: number;
   height: number;
+  alt?: string;
 }
 
 export interface Project {
@@ -21,6 +22,8 @@ export interface Project {
   demo?: string;
   demoLabel?: string;
   demoNote?: string;
+  additionalDemos?: { label: string; url: string }[];
+  article?: string;
   image?: PortfolioImage;
   imageKind?: 'screenshot' | 'concept' | 'illustration' | 'training';
   attribution?: string;
@@ -66,16 +69,17 @@ export const projects: Project[] = [
     github: 'https://github.com/Faizanyousaf140/RentEase-PK', visual: 'rental',
   },
   {
-    slug: 'doc2markdown', name: 'Document-to-Markdown VLM', eyebrow: '02 / MULTIMODAL & LLM FINE-TUNING',
+    slug: 'doc2markdown', name: 'ScribeLens — Document-to-Markdown VLM', eyebrow: '02 / MULTIMODAL & LLM FINE-TUNING',
     category: 'LLMs / RAG', status: 'Completed', featured: true,
-    description: 'Fine-tuning a vision-language model to understand document layouts.',
-    detail: 'Fine-tuned Qwen2-VL-2B with QLoRA/PEFT to transform document-page images into structured Markdown; packaged a Gradio interface for inspection.',
+    description: 'Turn document images into structured Markdown with a fine-tuned vision-language model.',
+    detail: 'Fine-tuned Qwen2-VL-2B with QLoRA/PEFT for document understanding. The ScribeLens Gradio interface presents the source page, extracted Markdown and developer-readable output side by side.',
     stack: ['PyTorch', 'Qwen2-VL', 'QLoRA', 'Hugging Face', 'Gradio'],
     github: 'https://github.com/Faizanyousaf140/VLM-qlora-doc2markdown',
     demo: 'https://huggingface.co/spaces/Faizan11112/doc2markdown-vlm',
-    demoNote: 'The Hugging Face demo may need to wake before inference is available.',
+    demoLabel: 'Open ScribeLens',
+    demoNote: 'If the Hugging Face Space is asleep, use its wake/restart control and wait for the model to load before extracting a document.',
     evaluation: { value: 'Test ROUGE-L: 0.57', detail: 'Repository-reported result on its unseen test split; validation ROUGE-L is 0.63.', url: 'https://github.com/Faizanyousaf140/VLM-qlora-doc2markdown/blob/main/README.md' },
-    image: { src: '/projects/doc2markdown-concept.webp', width: 1200, height: 800 }, imageKind: 'concept', visual: 'document',
+    image: { src: '/projects/scribelens-vlm.webp', width: 976, height: 583, alt: 'ScribeLens displaying a source document beside its extracted Markdown text' }, imageKind: 'screenshot', visual: 'document',
   },
   {
     slug: 'spotter-fuel-route-planner', name: 'Fuel Route Optimizer', eyebrow: 'ALGORITHMS / API DESIGN',
@@ -136,10 +140,16 @@ export const projects: Project[] = [
   {
     slug: 'urdu-transformer-chatbot', name: 'Urdu Transformer Chatbot', eyebrow: 'NLP / CONVERSATIONAL AI',
     category: 'NLP', status: 'Completed',
-    description: 'An Urdu conversational model with a Transformer encoder–decoder and interactive chat.',
-    detail: 'PyTorch model, SentencePiece tokenization and a Streamlit interface, with greedy decoding, beam search and top-k sampling for comparing responses.',
-    stack: ['PyTorch', 'Transformers', 'SentencePiece', 'Streamlit'],
+    description: 'An Urdu conversational Transformer trained from scratch, with right-to-left interactive chat.',
+    detail: 'Built a custom PyTorch encoder–decoder without pretrained language-model weights: multi-head attention, positional encoding, feed-forward layers and teacher forcing. SentencePiece preprocessing handles Urdu text; the interface compares greedy, beam-search and top-k responses.',
+    stack: ['PyTorch', 'Multi-head Attention', 'SentencePiece', 'Streamlit', 'Seq2Seq'],
     github: 'https://github.com/Faizanyousaf140/Conversational-Chatbot-in-Urdu',
+    demo: 'https://conversational-urdu-chatbot.streamlit.app/',
+    demoLabel: 'Urdu chat demo',
+    demoNote: 'Streamlit may show an inactivity screen. Select “Yes, get this app back up!” and allow the model to load.',
+    article: 'https://medium.com/@f223875/building-an-urdu-conversational-chatbot-from-scratch-transformer-with-multi-head-attention-e8dc686aacdd',
+    attribution: 'Built with Muhammad Ahmad Nadeem · supervised by Muhammad Usama',
+    evaluation: { value: 'Reported BLEU: 19.8 · ROUGE-L: 43.5', detail: 'Author-reported small-dataset evaluation: chrF 46.4, perplexity 27.8 and human evaluation 3.7/5. These are reported project results, not a new evaluation run.', url: 'https://medium.com/@f223875/building-an-urdu-conversational-chatbot-from-scratch-transformer-with-multi-head-attention-e8dc686aacdd' },
     image: { src: '/projects/urdu-chatbot.webp', width: 1200, height: 800 }, imageKind: 'illustration', visual: 'nlp',
   },
   {
@@ -167,25 +177,39 @@ export const projects: Project[] = [
     stack: ['PyTorch', 'WGAN-GP', 'Pix2Pix', 'CycleGAN', 'Gradio'],
     github: 'https://github.com/Faizanyousaf140/Deep-Generative-Models-GAN-Pix2Pix-CycleGan',
     demo: 'https://huggingface.co/spaces/Faizan11112/dcgan-wgan-anime-generation',
+    demoLabel: 'DCGAN & WGAN-GP',
+    additionalDemos: [
+      { label: 'Pix2Pix', url: 'https://huggingface.co/spaces/Faizan11112/pix2pix-sketch-colorization' },
+      { label: 'CycleGAN', url: 'https://huggingface.co/spaces/Faizan11112/cyclegan-sketch-photo' },
+    ],
+    demoNote: 'Each model has its own Hugging Face Space. Sleeping demos need a restart; free-CPU limits can temporarily prevent startup. Training samples and source remain available.',
     image: { src: '/projects/gan-comparison.webp', width: 895, height: 247 }, imageKind: 'training', visual: 'generative',
   },
   {
-    slug: 'ddpm-image-generation', name: 'Diffusion Image Generation', eyebrow: 'GENERATIVE AI / DIFFUSION',
+    slug: 'ddpm-image-generation', name: 'DDPM Face Generator', eyebrow: 'GENERATIVE AI / DIFFUSION',
     category: 'Generative AI', status: 'Completed',
-    description: 'A PyTorch DDPM implementation exploring image generation through iterative denoising.',
-    detail: 'Implements a U-Net with residual blocks, attention and time embeddings, a cosine noise schedule and a Gradio interface for sampling. An educational model trained on CelebA-HQ.',
+    description: 'Generate 128 × 128 faces from random noise and inspect the reverse-diffusion process.',
+    detail: 'An educational CelebA-HQ DDPM built in PyTorch with a U-Net, residual blocks, self-attention and sinusoidal time embeddings. The Gradio app displays a generated face alongside five intermediate denoising stages.',
     stack: ['PyTorch', 'DDPM', 'U-Net', 'Gradio'],
     github: 'https://github.com/Faizanyousaf140/Denoising-Diffusion-Probabilistic-Model-DDPM-for-Image-Generation',
     demo: 'https://huggingface.co/spaces/Faizan11112/ddpm-face-generator',
-    image: { src: '/projects/diffusion-concept.webp', width: 1200, height: 800 }, imageKind: 'concept', visual: 'generative',
+    demoLabel: 'Face generation demo',
+    demoNote: 'The Hugging Face Space may sleep between visits. Wake it if prompted; face generation can be slow on its free CPU host.',
+    image: { src: '/projects/ddpm-face-generator.webp', width: 1420, height: 688, alt: 'DDPM Face Generator displaying a generated face and five denoising stages from noise to face' }, imageKind: 'screenshot', visual: 'generative',
   },
   {
     slug: 'neural-storyteller', name: 'Neural Storyteller', eyebrow: 'MULTIMODAL / IMAGE CAPTIONING',
     category: 'Computer Vision', status: 'Completed',
-    description: 'Image-to-text caption generation with a ResNet-50 encoder and LSTM decoder.',
-    detail: 'An academic Flickr30k captioning project with a Streamlit interface, comparing greedy decoding and beam search with BLEU and qualitative examples.',
-    stack: ['PyTorch', 'ResNet-50', 'LSTM', 'BLEU', 'Streamlit'],
-    github: 'https://github.com/Faizanyousaf140/neural-storyteller-image-captioning-seq2seq', visual: 'vision',
+    description: 'A multimodal image-captioning system with ResNet-50 features and an LSTM Seq2Seq decoder.',
+    detail: 'Built a Flickr30k image-to-text pipeline with visual feature extraction, greedy search and beam search (k=3). Evaluates captions with BLEU-4, precision, recall and F1, and serves interactive inference through Streamlit.',
+    stack: ['PyTorch', 'ResNet-50', 'LSTM / Seq2Seq', 'BLEU-4', 'Streamlit'],
+    github: 'https://github.com/Faizanyousaf140/neural-storyteller-image-captioning-seq2seq',
+    demo: 'https://neural-storyteller-image-captioning-seq2seq.streamlit.app/',
+    demoLabel: 'Captioning demo',
+    demoNote: 'Streamlit may show an inactivity screen. Select “Yes, get this app back up!” and allow the model to load.',
+    article: 'https://medium.com/@f223875/neural-storyteller-image-captioning-with-seq2seq-resnet50-lstm-bfd486146d8d',
+    evaluation: { value: 'Beam BLEU-4: 0.1648', detail: 'Repository-reported Flickr30k results: greedy BLEU-4 0.1493; beam search (k=3) precision 0.5859, recall 0.1546 and F1 0.2446.', url: 'https://github.com/Faizanyousaf140/neural-storyteller-image-captioning-seq2seq/blob/main/README.md' },
+    visual: 'vision',
   },
   {
     slug: 'masked-autoencoder', name: 'Masked Autoencoder / ViT', eyebrow: 'SELF-SUPERVISED / VISION',

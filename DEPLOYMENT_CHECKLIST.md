@@ -1,4 +1,4 @@
-# Verification and deployment — updated 24 November 2026
+# Verification and deployment — updated 29 November 2026
 
 ## Completed locally
 
@@ -100,3 +100,15 @@ Production EmailJS/PostHog settings and a real EmailJS delivery check remain out
 - [x] A real submission from the primary live form used the new service and returned HTTP 200 `OK`. The form displayed success and reset its fields; no browser runtime errors occurred.
 - [x] The owner confirmed the test email arrived. The earlier HTTP 412 sending blocker is resolved.
 - [x] The secondary production domain responds successfully and continues to render the form and its conversation action. Application code and dependencies are unchanged from the passing lint, TypeScript and browser checks.
+
+## Multimodal projects and demo links - 29 November 2026
+
+- [x] Replaced VLM/DDPM concepts with the owner's real, uncropped application screenshots. Recorded provenance and archived unused concepts outside Git.
+- [x] Updated ScribeLens, DDPM, Neural Storyteller and the Urdu Transformer descriptions, decoding details, reported evaluation and attribution.
+- [x] Resolved the supplied short links and added direct model demos, both write-ups and separate GAN/Pix2Pix/CycleGAN actions. All 19 public project repositories respond with HTTP 200.
+- [x] Added original-asset retry and a usable source-link fallback for failed project images.
+- [x] Lint, TypeScript and production build pass. Dependency inputs are unchanged.
+- [x] Production-server Chromium checks at 1440/768/390/320 pixels in both themes pass for all 20 projects, 13 uncropped/decoded images, model links, write-ups, evaluation text, filters, full-size image tabs, anchors and byte-identical CV. No overflow or runtime errors.
+- [x] Simulated optimizer outage loads the original screenshot. Simulated failure of both versions displays a readable project-source fallback.
+- [ ] Owner-side hosting follow-up: DCGAN/WGAN-GP and CycleGAN restart requests returned Hugging Face's free-CPU quota error. Resolve the hosting quota or choose which Spaces to keep running; no paid hardware or pauses of other apps were applied.
+- [ ] Confirm successful model inference after hosted demos wake. ScribeLens, DDPM and Pix2Pix reported running; the two Streamlit inactivity controls accepted wake requests. Interface availability and actual inference are tracked separately.

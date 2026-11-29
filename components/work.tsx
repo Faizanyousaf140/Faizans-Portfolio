@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowRight, ArrowUpRight, Github, Layers3 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BookOpen, ExternalLink, Github, Layers3 } from 'lucide-react';
 import { profile, projects, type Project, type ProjectCategory } from '@/data/portfolio';
 import { ProjectArt } from '@/components/project-art';
 
@@ -12,6 +12,8 @@ function ProjectActions({ project }: { project: Project }) {
   return <><div className="project-links">
     {project.github ? <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`${project.name} source code`}><Github size={16}/> Source <ArrowUpRight size={14}/></a> : <span className="project-coming-soon">Private prototype · details above</span>}
     {project.demo && <a href={project.demo} target="_blank" rel="noopener noreferrer" aria-label={`${project.name} demo`}><ArrowUpRight size={15}/> {project.demoLabel || 'Demo'}</a>}
+    {project.additionalDemos?.map(demo => <a key={demo.url} href={demo.url} target="_blank" rel="noopener noreferrer" aria-label={`${project.name}: ${demo.label} demo`}><ExternalLink size={15} aria-hidden="true"/> {demo.label}</a>)}
+    {project.article && <a href={project.article} target="_blank" rel="noopener noreferrer" aria-label={`${project.name} project write-up`}><BookOpen size={15} aria-hidden="true"/> Read write-up</a>}
   </div>{project.demoNote && <p className="project-demo-note">{project.demoNote}</p>}</>;
 }
 

@@ -9,10 +9,10 @@ I build full-stack applications and AI/ML systems, from Next.js/TypeScript inter
 | Area | Projects |
 | --- | --- |
 | Full-stack AI | AI Knowledge OS: contextual RAG chat, semantic search, APIs and background embedding jobs |
-| Multimodal fine-tuning | Document-to-Markdown VLM: Qwen2-VL-2B with QLoRA/PEFT and Gradio |
+| Multimodal fine-tuning | ScribeLens: document-to-Markdown extraction with Qwen2-VL-2B, QLoRA/PEFT and Gradio |
 | Speech and NLP | VerbatimAI: Whisper transcription, summarization and semantic retrieval |
 | NLP and retrieval | Urdu Transformer chatbot, BERT feedback classification, T5/BART summarization and Clinical Notes RAG |
-| Generative AI | DDPM, DCGAN/WGAN-GP and Pix2Pix/CycleGAN |
+| Generative AI | DDPM Face Generator, DCGAN/WGAN-GP and separate Pix2Pix/CycleGAN demos |
 | Computer vision | Neural Storyteller image captioning and MAE/ViT |
 | Applied ML | Loan Approval Predictor: data preparation, classifier comparison and prediction interfaces |
 | Product and backend | RentEase PK, Fuel Route Optimizer, ELD Trip Planner, Craftopia.pk and authentication/CI automation |
@@ -20,6 +20,10 @@ I build full-stack applications and AI/ML systems, from Next.js/TypeScript inter
 The homepage shows six selected projects spanning full-stack AI, multimodal fine-tuning, speech/NLP, classical machine learning, web development and backend engineering. Loan Approval Predictor is included in this default selection; Clinical Notes RAG remains in the archive. The expandable archive retains all 20, with AI/ML and full-stack first among eight category filters. The Urdu-to-Roman-Urdu study is attributed as an adapted/forked academic project. AgentQA Cloud is marked in development, with planned features identified explicitly. Cards without screenshots use text rather than decorative placeholders.
 
 The VLM card links its repository-reported test ROUGE-L of 0.57 (validation: 0.63). The Fuel Route Optimizer links its documented 178-test run from 17 November 2026. These are repository-reported results, not benchmarks independently rerun during portfolio maintenance. Working ELD Trip Planner and Craftopia demos are linked. AI Knowledge OS is labeled as a starter frontend preview, separate from the API/RAG implementation in its source; its card uses a real browser capture. The VLM demo may need to wake before inference is available.
+
+ScribeLens and DDPM use the owner's actual application screenshots, including extracted Markdown and intermediate denoising samples. Neural Storyteller includes its ResNet-50/LSTM Seq2Seq architecture, greedy/beam decoding, repository-reported BLEU-4/precision/recall/F1 results, Streamlit demo and Medium write-up. The Urdu chatbot describes training from scratch, multi-head attention, teacher forcing, right-to-left chat and all three decoding strategies, with the owner's reported evaluation and team credit. GANs link directly to the DCGAN/WGAN-GP, Pix2Pix and CycleGAN Spaces. Model demo links use canonical destinations instead of LinkedIn redirects.
+
+Free-hosted demos can sleep or be limited by the host's CPU quota; cards explain startup and retain source/evidence links. A running interface is not treated as proof that model inference was independently tested. See the dated audit for observed hosting limits.
 
 At Deaimer, I work on coding-task preparation, Docker/Linux harnesses, tool calling, reference solutions, automated verification and failure analysis. Models worked with include GPT-6 Astra, GPT-5.6 Sol, Claude Opus 5, Opus 5.5 and Sonnet 5.5; tools include Codex and Claude Code. The role describes contributions through training/evaluation tasks and harnesses. Three published Deaimer research perspectives are linked with their PDFs.
 
@@ -63,12 +67,14 @@ PostHog runs only in production when configured. Autocapture and session recordi
 - `public/images/faizan-blue-portrait.webp`: the owner's supplied blue-background portrait, optimized to 52 KB and served responsively by Next.js, with metadata removed. The original photo is unchanged.
 - `public/education/fast-nuces.webp`: official campus-hosted NUCES logo.
 - `public/certificates/`: four Coursera certificates, two internship documents and the HEC result. The public Digital Genei letter has personal phone/email/address redacted; the HEC preview omits the CNIC. Original local documents are unchanged.
-- `public/projects/`: supplied application screenshots, an actual AI Knowledge OS frontend preview, labeled overview illustrations from the old portfolio, a repository-sourced GAN training comparison and three generated concept illustrations. Generated images are visibly labeled; sources, exact prompts and output paths are in [docs/asset-provenance.json](docs/asset-provenance.json).
+- `public/projects/`: supplied application screenshots (including ScribeLens and DDPM), an actual AI Knowledge OS frontend preview, labeled overview illustrations from the old portfolio, a repository-sourced GAN training comparison and one labeled BERT concept illustration. Superseded VLM/DDPM concepts are retained in ignored local storage. Sources, prompts and output paths are in [docs/asset-provenance.json](docs/asset-provenance.json).
 
 - `public/companies/` and `public/research/`: Deaimer logo and original article covers.
 - `public/Faizan_Yousaf_Software_Engineer.pdf`: reviewed one-page CV, reconciled with the site on 23 November 2026. It balances AI/ML and full-stack development with agentic AI, tool calling and coding-agent evaluation experience. It uses the confirmed Deaimer title, certificate dates and concurrent part-time context, and retains the owner's approved phone number. `/resume.pdf` is a compatibility URL with identical bytes.
 
 Project and certificate images use `{ src, width, height }` in `data/portfolio.ts` to preserve their original proportions. Project images fill the card width, captions and artwork labels sit below them, and each image opens at full size. The project archive uses two columns on larger screens and one on phones. Certificate and HEC previews also use their natural proportions.
+
+If an optimized project image fails, its original local asset is retried once. If that also fails, the card displays a readable fallback with its project-source link instead of a broken image or loading spinner. This recovery is covered by simulated optimizer and missing-file browser checks.
 
 The reviewed editable source is `local-only/resume-reviewed.docx`, with local HTML/PDF export helpers. Original CV/source backups, the obsolete CV helper and unused assets remain in ignored `local-only/`, outside the published site. Dependencies, build output, local QA evidence and environment files are ignored. GitHub contains the current Next.js source, required assets and maintenance documentation. Old React/CRACO portfolio directories remain unchanged.
 
