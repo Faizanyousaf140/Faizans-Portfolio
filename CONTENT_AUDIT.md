@@ -1,5 +1,32 @@
 # Portfolio v2 — Content and Accuracy Audit (22 November 2026)
 
+## Final section-by-section review — 30 November 2026
+
+Reviewed the complete rendered page, all expanded project/certificate content and linked demonstration screens. This entry supersedes earlier statements about the public HEC proof destination.
+
+| Area | Checks |
+| --- | --- |
+| Header and hero | All navigation anchors, mobile menu/Escape/resize behavior, portrait, social links, CV download, system theme, saved theme and theme-color metadata |
+| Projects | All 20 cards, every category filter, archive toggle, keyboard-operated implementation notes/example, source/evidence links, full-size pictures and simulated image-failure recovery |
+| Experience and education | Four roles, July 2026 Deaimer date, confirmed title, part-time overlap, internship previews, employer links and NUCES logo |
+| Research and writing | Four Deaimer article destinations and four genuine PDF downloads; five primary-profile Medium posts and the two project write-ups |
+| About and skills | Broad AI/ML, full-stack and agentic positioning, text wrapping and both theme palettes |
+| Credentials | Six full certificate cards, expandable Google certificates, four provider verification pages and the redacted HEC result |
+| Contact and footer | Field validation, honeypot, duplicate protection, success/reset, network-failure recovery, clipboard, keyboard focus, email/social links and return-to-top |
+
+Four improvements were made during this review:
+
+1. Before hydration, the contact section now offers direct email. With JavaScript disabled or application scripts unavailable, it no longer presents a form that posts to an unsupported endpoint or a nonfunctional copy button. The configured EmailJS form becomes available after hydration.
+2. The HEC proof link previously opened the original externally shared document, which contains personal identification details. The site and both CV PDFs now link the existing redacted result image. The editable DOCX/HTML sources were reconciled. The PDF remains one page with identical visible text and 18 hyperlinks. Original local documents and the external Drive file/sharing settings were not modified.
+3. Expanded Google certificate cards now span the full credentials grid instead of nesting two narrow cards inside one column. Verified equal card widths on desktop and mobile.
+4. Added the repaired RAG Direct demonstration to Clinical Notes RAG, explicitly identifying its synthetic notes and CPU-friendly model separately from the clinical research source.
+
+Verification includes all 32 rendered images, 93 unique link destinations, no duplicate IDs or broken section anchors, and safe new-tab links. Layout/interaction checks cover 1440, 1024, 768, 760, 520, 390 and 320 pixels in both themes. The contact fallback was separately tested with JavaScript disabled and failed script downloads. Automated accessibility checks report zero WCAG A/AA violations on desktop/mobile in both themes; gradient backgrounds still require visual judgment.
+
+Linked app review went beyond their landing pages: all nine AI Knowledge OS routes open (the deployment remains a labeled frontend preview; no account was created), all six Craftopia product-detail pages and their images load, and ELD generated a real 468.2-mile sample route with stops and a daily log. All eight Hugging Face application interfaces were opened, including embedded workers; their unchanged deployments retain the earlier real-inference evidence. The original Urdu Streamlit app produced a reply, and Neural Storyteller produced greedy and beam captions from an uploaded image inside their actual nested app frames. No purchase, order or external message was sent.
+
+The four Coursera verification pages display the owner's name and matching course/specialization details. Medium's eight destinations and LinkedIn restrict automated access; their supplied canonical URLs are retained, and restricted checks are not reported as successful page-content verification. Source/evidence URLs, local files and Deaimer PDFs respond successfully. Test evidence remains in ignored `test-results/deep-review-2026-11-30/`.
+
 ## Completion review — 30 November 2026
 
 This entry supersedes conflicting historical joining dates, demo availability and configuration notes below. Earlier entries remain as the audit history.

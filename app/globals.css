@@ -349,7 +349,8 @@ button { cursor: pointer; }
 /* Credentials */
 .credentials-section { background: var(--bg-soft); }
 .credentials-layout { display: grid; grid-template-columns: 0.83fr 1.17fr; gap: 20px; }
-.additional-credentials > summary { color: var(--accent); cursor: pointer; padding: 16px 0; font-size: 13px; font-weight: 650; }
+.additional-credentials { grid-column: 1 / -1; min-width: 0; }
+.additional-credentials > summary { color: var(--accent); cursor: pointer; padding: 16px 0; font-size: .875rem; font-weight: 650; }
 .achievement-card { min-height: 360px; align-self: start; background: radial-gradient(circle at 72% 31%, var(--achievement-glow) 0%,transparent 55%), var(--achievement-bg); border: 1px solid var(--line); border-radius: 13px; display: flex; flex-direction: column; padding: 27px; overflow: hidden; }
 .achievement-top { display: flex; align-items: center; justify-content: space-between; color: var(--muted); letter-spacing: .13em; font-size: 10px; font-weight: 750; }
 .achievement-icon { width: 47px; height: 47px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #a6bd88; color: var(--accent); }

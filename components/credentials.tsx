@@ -31,7 +31,7 @@ export function Credentials() {
             <span className="achievement-preview-image"><Image src="/certificates/hec-nsct-result.webp" alt="HEC National Skills Competency Test result showing 71 points and 97.7th percentile" width={1601} height={1813} sizes="(max-width: 760px) 85vw, (max-width: 980px) 42vw, 420px" /></span>
             <span className="achievement-preview-caption">View result image</span>
           </a>
-          <a className="achievement-foot achievement-proof" href="https://drive.google.com/file/d/1ah8CnYb5MKX_K-Mob808zeQZgUoyHt7n/view" target="_blank" rel="noopener noreferrer" aria-label="View HEC National Skills Competency Test result">VIEW HEC RESULT <ArrowUpRight size={15} aria-hidden="true" /></a>
+          <a className="achievement-foot achievement-proof" href="/certificates/hec-nsct-result.webp" target="_blank" rel="noopener noreferrer" aria-label="View HEC National Skills Competency Test result">VIEW HEC RESULT <ArrowUpRight size={15} aria-hidden="true" /></a>
         </div>
         <div className="certification-stack">
           {credentials.slice(0, 4).map(c => <CertificateCard key={c.name} credential={c} />)}

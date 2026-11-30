@@ -100,6 +100,9 @@ export const projects: Project[] = [
     detail: 'Retrieves relevant MIMIC-IV-Ext DiReCT passages with embeddings and FAISS, then provides supporting context alongside generated answers. Research prototype; not a medical device.',
     stack: ['Python', 'FAISS', 'Sentence Transformers', 'LLMs'],
     github: 'https://github.com/Faizanyousaf140/RAG-for-Diagnostic-Reasoning-in-Clinical-Notes-DiReCT-',
+    demo: 'https://huggingface.co/spaces/Faizan11112/RAG-Direct',
+    demoLabel: 'Synthetic-notes demo',
+    demoNote: 'The public demo uses synthetic notes and a CPU-friendly language model. The source repository documents the clinical research setup.',
     image: { src: '/projects/clinical-rag.webp', width: 1200, height: 800 }, imageKind: 'illustration', visual: 'clinical',
   },
   {

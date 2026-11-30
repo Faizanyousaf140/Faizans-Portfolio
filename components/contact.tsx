@@ -1,10 +1,16 @@
 'use client';
 
-import { useRef, useState, type FormEvent } from 'react';
+import { useRef, useState, useSyncExternalStore, type FormEvent } from 'react';
 import { ArrowRight, Check, Copy, Github, Linkedin, Mail, Send } from 'lucide-react';
 import { profile } from '@/data/portfolio';
 
+// Keep direct email usable until the browser can handle the form and clipboard.
+const subscribeToHydration = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
+
 export function Contact() {
+  const hydrated = useSyncExternalStore(subscribeToHydration, clientReady, serverReady);
   const [copied, setCopied] = useState(false);
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const sending = useRef(false);
@@ -12,7 +18,7 @@ export function Contact() {
   const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
   const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
   const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
-  const configured = Boolean(serviceId && templateId && publicKey);
+  const configured = Boolean(serviceId && templateId && publicKey) && hydrated;
 
   async function sendMessage(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -61,7 +67,7 @@ export function Contact() {
         event.preventDefault();
         nameInput.current?.form?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
         nameInput.current?.focus({ preventScroll: true });
-      } : undefined}>Start a conversation <Mail size={19} aria-hidden="true"/></a><button className="button button-contact-outline" type="button" onClick={copyEmail} aria-live="polite">{copied ? <Check size={17}/> : <Copy size={17}/>} {copied ? 'Email copied' : 'Copy email address'}</button></div>
+      } : undefined}>Start a conversation <Mail size={19} aria-hidden="true"/></a>{hydrated && <button className="button button-contact-outline" type="button" onClick={copyEmail} aria-live="polite">{copied ? <Check size={17}/> : <Copy size={17}/>} {copied ? 'Email copied' : 'Copy email address'}</button>}</div>
       {configured && <form id="contact-form" className="contact-form" method="post" onSubmit={sendMessage} aria-label="Send Faizan a message" aria-describedby="contact-form-note" aria-busy={status === 'sending'} data-ph-no-capture>
         <fieldset disabled={status === 'sending'}>
           <legend>Send a message</legend>
