@@ -35,7 +35,8 @@ See [docs/hosting.md](docs/hosting.md) for routes, API changes, model/data scope
 
 ## Publication follow-up
 
-- [ ] Push the final portfolio update and verify Vercel's production deployment.
-- [ ] Verify live pageview ingestion, July joining date, both CV URLs, metadata and mobile/theme behavior on the final deployment.
+- [x] Push implementation commit `c2ff10e`; Vercel reports a successful production deployment.
+- [x] Verify live pageview ingestion (HTTP 200, accepted), July joining date, MAE demo, POST fallback, both CV URLs and metadata on the canonical domain. Confirm both PDF URLs on the secondary domain match the reviewed local file.
+- [x] Repeat desktop/mobile checks in both themes on production: all 20 projects, supplied images, research/writing links, navigation and simulated image-failure recovery pass without horizontal overflow or runtime errors.
 
 Environment files, credentials, local helpers, original documents and QA evidence remain ignored. Dashboard-only analytics inspection requires the owner's PostHog dashboard access; browser ingestion verification is recorded separately.

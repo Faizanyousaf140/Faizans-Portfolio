@@ -12,6 +12,7 @@ This entry supersedes conflicting historical joining dates, demo availability an
 - Added an HTML POST fallback to the contact form to keep field values out of GET query strings. Existing EmailJS settings remain configured; contact regression checks intercept delivery and send no new real email. The owner-confirmed production delivery from 24 November remains the latest real email test.
 - Current validation passes: zero reported dependency vulnerabilities; lint, TypeScript and production build; browser checks at 1440/768/390/320 pixels in both themes; zero automated WCAG A/AA violations on desktop/mobile; all 22 unique GitHub project/evidence links respond HTTP 200. Image recovery, navigation, archive/filter behavior, contact recovery and PDF bytes are covered by browser checks.
 - Cold starts and CPU inference delays remain normal hosting constraints. Model smoke tests establish working execution, not reproduction of training results. Final publication status is recorded in [DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md).
+- Published implementation commit `c2ff10e`; Vercel reports success. Live desktop/mobile checks pass in both themes, including simulated optimized-image and missing-file failures. The live PostHog endpoint accepts pageviews, and both public CV URLs on both portfolio domains match the reviewed local PDF bytes. No new real contact email was sent.
 
 ## Materials reviewed
 - The supplied ZIP `Faizans-Portfolio-main.zip` (Create React App/CRACO, React JavaScript components, profile data, images and old PDF).
