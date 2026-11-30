@@ -35,8 +35,18 @@ See [docs/hosting.md](docs/hosting.md) for routes, API changes, model/data scope
 
 ## Publication follow-up
 
-- [x] Push implementation commit `c2ff10e`; Vercel reports a successful production deployment.
+- [x] Publish implementation commits `c2ff10e` and `4221bb7`; Vercel reports successful production deployments.
 - [x] Verify live pageview ingestion (HTTP 200, accepted), July joining date, MAE demo, POST fallback, both CV URLs and metadata on the canonical domain. Confirm both PDF URLs on the secondary domain match the reviewed local file.
 - [x] Repeat desktop/mobile checks in both themes on production: all 20 projects, supplied images, research/writing links, navigation and simulated image-failure recovery pass without horizontal overflow or runtime errors.
+
+## Final review follow-up
+
+- [x] Review all seven sections, expanded project/certificate content, 32 rendered images and 93 unique link destinations. No duplicate IDs, broken section anchors or unsafe new-tab links.
+- [x] Fix the desktop Google certificate grid and add the working synthetic-notes RAG demonstration.
+- [x] Test all nine contact-readiness cases on production: normal scripts, disabled JavaScript and failed script downloads at 1440/390/320 pixels. A direct-email fallback remains usable before hydration.
+- [x] Replace the unredacted external HEC destination on the site and both CVs with the public redacted image. Confirm one page, 18 hyperlinks, unchanged visible text and identical rendered PDF pixels; reconcile editable sources.
+- [x] Verify real Urdu and image-captioning Streamlit inference inside nested app frames; all eight Hugging Face pages remain running on the same three CPU allocations.
+- [x] Check linked app subpages: ten AI Knowledge OS routes and 108 Craftopia URLs respond successfully; six product-detail pages/images pass browser checks. ELD generates a sample route and daily log.
+- [x] Record the verification limits: eight Medium destinations and LinkedIn restrict automation; account creation, purchases and business messages were not performed. Original external Drive sharing settings remain unchanged.
 
 Environment files, credentials, local helpers, original documents and QA evidence remain ignored. Dashboard-only analytics inspection requires the owner's PostHog dashboard access; browser ingestion verification is recorded separately.
