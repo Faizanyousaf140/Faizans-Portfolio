@@ -1,5 +1,18 @@
 # Portfolio v2 — Content and Accuracy Audit (22 November 2026)
 
+## Completion review — 30 November 2026
+
+This entry supersedes conflicting historical joining dates, demo availability and configuration notes below. Earlier entries remain as the audit history.
+
+- The owner confirmed **July 2026** as the Deaimer joining month. Updated the visible experience timeline, reviewed editable CV and both public PDFs. A PDF text comparison confirms this is the only CV text change; the one-page layout, approved phone number, broad AI/ML/full-stack/agentic focus and all 18 hyperlinks are preserved.
+- Resolved the three-CPU-slot hosting limit by keeping ScribeLens separate and sharing the other two existing workers. All eight original Hugging Face Space pages report running; five now serve lightweight static entries. Original source, checkpoints and Git history are preserved. Direct API destinations changed for moved applications; see [docs/hosting.md](docs/hosting.md).
+- Verified actual inference: sentiment classification, greedy/beam image captions, default and uploaded RAG answers, DCGAN and WGAN-GP generation, both CycleGAN directions, Pix2Pix translation, full DDPM sampling and document-to-Markdown extraction. Also tested uploads through the public Hugging Face viewer. Native Streamlit HTTPS embedding cookies resolve cross-site uploads while CORS, host restrictions and XSRF validation remain enabled; missing-token uploads are rejected.
+- Recovered the original MAE architecture from the owner's local notebook and restored strict loading of the supplied epoch-28 checkpoint. Updated the MAE repository and existing Streamlit entry, then verified reconstruction with three 224-pixel outputs. Per-image metrics use source-patch statistics for normalization reversal; they are conditional visualization measurements, not a reproduced dataset benchmark. Original local notebook/checkpoint files were not modified.
+- Validated the existing PostHog ingestion key and saved the public key/host as encrypted Vercel production variables. A production-build browser check received HTTP 200 with an accepted ingestion response. Bot filtering, disabled autocapture and disabled session recording are retained. This verifies the transport, not the owner's dashboard presentation.
+- Added an HTML POST fallback to the contact form to keep field values out of GET query strings. Existing EmailJS settings remain configured; contact regression checks intercept delivery and send no new real email. The owner-confirmed production delivery from 24 November remains the latest real email test.
+- Current validation passes: zero reported dependency vulnerabilities; lint, TypeScript and production build; browser checks at 1440/768/390/320 pixels in both themes; zero automated WCAG A/AA violations on desktop/mobile; all 22 unique GitHub project/evidence links respond HTTP 200. Image recovery, navigation, archive/filter behavior, contact recovery and PDF bytes are covered by browser checks.
+- Cold starts and CPU inference delays remain normal hosting constraints. Model smoke tests establish working execution, not reproduction of training results. Final publication status is recorded in [DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md).
+
 ## Materials reviewed
 - The supplied ZIP `Faizans-Portfolio-main.zip` (Create React App/CRACO, React JavaScript components, profile data, images and old PDF).
 - Eight job-specific CV PDFs across Full-Stack, MERN, Backend, AI/LLMs, SQA and DevOps.

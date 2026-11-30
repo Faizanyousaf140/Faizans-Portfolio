@@ -62,7 +62,7 @@ export function Contact() {
         nameInput.current?.form?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
         nameInput.current?.focus({ preventScroll: true });
       } : undefined}>Start a conversation <Mail size={19} aria-hidden="true"/></a><button className="button button-contact-outline" type="button" onClick={copyEmail} aria-live="polite">{copied ? <Check size={17}/> : <Copy size={17}/>} {copied ? 'Email copied' : 'Copy email address'}</button></div>
-      {configured && <form id="contact-form" className="contact-form" onSubmit={sendMessage} aria-label="Send Faizan a message" aria-describedby="contact-form-note" aria-busy={status === 'sending'} data-ph-no-capture>
+      {configured && <form id="contact-form" className="contact-form" method="post" onSubmit={sendMessage} aria-label="Send Faizan a message" aria-describedby="contact-form-note" aria-busy={status === 'sending'} data-ph-no-capture>
         <fieldset disabled={status === 'sending'}>
           <legend>Send a message</legend>
           <p id="contact-form-note">Your message goes to my inbox. I&apos;ll reply to the email address you provide.</p>

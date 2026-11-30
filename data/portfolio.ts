@@ -79,7 +79,7 @@ export const projects: Project[] = [
     github: 'https://github.com/Faizanyousaf140/VLM-qlora-doc2markdown',
     demo: 'https://huggingface.co/spaces/Faizan11112/doc2markdown-vlm',
     demoLabel: 'Open ScribeLens',
-    demoNote: 'If the Hugging Face Space is asleep, use its wake/restart control and wait for the model to load before extracting a document.',
+    demoNote: 'Document extraction runs on CPU and can take several minutes. After inactivity, allow the model to wake and finish loading before extracting a document.',
     evaluation: { value: 'Test ROUGE-L: 0.57', detail: 'Repository-reported result on its unseen test split; validation ROUGE-L is 0.63.', url: 'https://github.com/Faizanyousaf140/VLM-qlora-doc2markdown/blob/main/README.md' },
     image: { src: '/projects/scribelens-vlm.webp', width: 976, height: 583, alt: 'ScribeLens displaying a source document beside its extracted Markdown text' }, imageKind: 'screenshot', visual: 'document',
   },
@@ -184,7 +184,7 @@ export const projects: Project[] = [
       { label: 'Pix2Pix', url: 'https://huggingface.co/spaces/Faizan11112/pix2pix-sketch-colorization' },
       { label: 'CycleGAN', url: 'https://huggingface.co/spaces/Faizan11112/cyclegan-sketch-photo' },
     ],
-    demoNote: 'Each model has its own Hugging Face Space. Sleeping demos need a restart; free-CPU limits can temporarily prevent startup. Training samples and source remain available.',
+    demoNote: 'The demos may need to start after inactivity. CPU image generation can take a few minutes. Training samples and source remain available.',
     image: { src: '/projects/gan-comparison.webp', width: 895, height: 247 }, imageKind: 'training', visual: 'generative',
   },
   {
@@ -196,7 +196,7 @@ export const projects: Project[] = [
     github: 'https://github.com/Faizanyousaf140/Denoising-Diffusion-Probabilistic-Model-DDPM-for-Image-Generation',
     demo: 'https://huggingface.co/spaces/Faizan11112/ddpm-face-generator',
     demoLabel: 'Face generation demo',
-    demoNote: 'The Hugging Face Space may sleep between visits. Wake it if prompted; face generation can be slow on its free CPU host.',
+    demoNote: 'Face generation can take a few minutes on CPU. Let sampling finish before starting another request. The Space may need to wake after inactivity.',
     image: { src: '/projects/ddpm-face-generator.webp', width: 1420, height: 688, alt: 'DDPM Face Generator displaying a generated face and five denoising stages from noise to face' }, imageKind: 'screenshot', visual: 'generative',
   },
   {
@@ -222,6 +222,9 @@ export const projects: Project[] = [
     detail: 'A PyTorch MAE on TinyImageNet with an asymmetric ViT encoder–decoder, 16 × 16 patches and 75% masking. Trains with masked-patch MSE and mixed precision; the interface compares the original, masked input and reconstruction, with per-image PSNR/SSIM.',
     stack: ['PyTorch', 'Vision Transformers', 'MAE', 'TinyImageNet'],
     github: 'https://github.com/Faizanyousaf140/mae-vit-self-supervised-image-representation',
+    demo: 'https://faizan11112-ddpm-face-generator.hf.space/mae/',
+    demoLabel: 'MAE reconstruction demo',
+    demoNote: 'Uses the supplied epoch-28 checkpoint. PSNR and SSIM describe a single image visualization, not a dataset benchmark.',
     article: 'https://medium.com/@faizanyousaf140/seeing-the-unseen-learning-image-representations-with-masked-autoencoders-90c458ae155f',
     image: { src: '/projects/mae-vit-reconstruction.webp', width: 1600, height: 694, alt: 'MAE and ViT application displaying an original cricket photograph, 75 percent masked patches, reconstructed image and per-image metrics' }, imageKind: 'screenshot', visual: 'vision',
   },
@@ -277,7 +280,7 @@ export const deaimerAuthorUrl = 'https://www.deaimer.com/research/authors/R4hfwa
 
 export const experience: Experience[] = [
   {
-    position: profile.jobTitle, organization: 'Deaimer', when: 'Jun 2026 — Present', kind: 'Full-time · On-site',
+    position: profile.jobTitle, organization: 'Deaimer', when: 'Jul 2026 — Present', kind: 'Full-time · On-site',
     focus: 'LLM Evaluation & Agent Harnesses',
     organizationDescription: 'AI research lab building reinforcement-learning environments, coding-agent benchmarks and evaluation datasets.',
     logo: '/companies/deaimer.png', organizationUrl: 'https://www.deaimer.com/', authorUrl: deaimerAuthorUrl,
