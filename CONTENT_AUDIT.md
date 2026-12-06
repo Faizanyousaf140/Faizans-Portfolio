@@ -1,5 +1,14 @@
 # Portfolio v2 — Content and Accuracy Audit (22 November 2026)
 
+## Deaimer employer recognition — 6 December 2026
+
+- Added **Employee of the Month — November 2026** under Awards & Credentials, using the owner's specified award month. Deaimer's official LinkedIn announcement confirms Faizan Yousaf as the recipient and recognizes his engineering quality and contributions. The post was published in December; its publication date is separate from the award month.
+- Primary source: https://www.linkedin.com/posts/deaimer_employeeofthemonth-teamdeaimer-employeerecognition-activity-7534147411213115392-8WQa . Retrieved directly from Deaimer's public company updates and checked against the individual post.
+- Reused the original 800 × 800 announcement artwork as an optimized local WebP, preserving the entire image and recording its source in `docs/asset-provenance.json`. The full-size artwork and official announcement open in separate tabs.
+- Updated the existing credentials heading and introduction to include recognition. The original ML/NLP certificate order, HEC result and other course/internship credentials are retained.
+- The owner's recent-activity/repost page restricts public automated access. No personal repost permalink was verified; the card uses the official company announcement as its source.
+- Validation: lint, TypeScript and the production build pass. Chromium at 1440/768/390/320 pixels in both themes verifies the complete image, keyboard-operated full-size tab, correct month/source link and retained certificate order, without overflow or runtime errors. Scoped automated WCAG A/AA checks report zero violations in all eight layouts.
+
 ## Final section-by-section review — 30 November 2026
 
 Reviewed the complete rendered page, all expanded project/certificate content and linked demonstration screens. This entry supersedes earlier statements about the public HEC proof destination.

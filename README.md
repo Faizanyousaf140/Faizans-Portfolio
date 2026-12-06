@@ -6,6 +6,8 @@ I build full-stack applications and AI/ML systems, from Next.js/TypeScript inter
 
 ## Selected work
 
+Deaimer's **Employee of the Month — November 2026** recognition appears in the Awards & Credentials section, with the original announcement artwork, a full-size image link and the [official LinkedIn announcement](https://www.linkedin.com/posts/deaimer_employeeofthemonth-teamdeaimer-employeerecognition-activity-7534147411213115392-8WQa). Employer recognition is presented separately from course certificates.
+
 | Area | Projects |
 | --- | --- |
 | Full-stack AI | AI Knowledge OS: contextual RAG chat, semantic search, APIs and background embedding jobs |
@@ -74,6 +76,7 @@ PostHog runs only in production when configured. Its key and host are saved as e
 - `public/projects/`: supplied application screenshots (including ScribeLens, DDPM, MAE/ViT, Neural Storyteller and the Urdu Gradio prototype), an actual AI Knowledge OS frontend preview, labeled overview illustrations from the old portfolio, a repository-sourced GAN training comparison and one labeled BERT concept illustration. Neural Storyteller includes an expandable owner-supplied caption example. Superseded VLM/DDPM concepts and the former Urdu illustration are retained in ignored local storage. Sources, prompts and output paths are in [docs/asset-provenance.json](docs/asset-provenance.json).
 
 - `public/companies/` and `public/research/`: Deaimer logo and original article covers.
+- `public/recognition/`: original Deaimer Employee of the Month announcement artwork, with responsive display and a full-size image link. Source and award-month attribution are recorded in the content audit and asset-provenance manifest.
 - `public/Faizan_Yousaf_Software_Engineer.pdf`: reviewed one-page CV, reconciled with the site on 30 November 2026. It balances AI/ML and full-stack development with agentic AI, tool calling and coding-agent evaluation experience. It uses the confirmed Deaimer title and July 2026 joining date, certificate dates and concurrent part-time context, and retains the owner's approved phone number and all 18 hyperlinks. `/resume.pdf` is a compatibility URL with identical bytes.
 
 Project and certificate images use `{ src, width, height }` in `data/portfolio.ts` to preserve their original proportions. Project images fill the card width, captions and artwork labels sit below them, and each image opens at full size. The project archive uses two columns on larger screens and one on phones. Certificate and HEC previews also use their natural proportions.

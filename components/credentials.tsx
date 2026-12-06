@@ -1,6 +1,25 @@
 import Image from 'next/image';
-import { ArrowUpRight, Medal } from 'lucide-react';
-import { credentials, type Credential } from '@/data/portfolio';
+import { ArrowUpRight, Medal, Trophy } from 'lucide-react';
+import { credentials, recognitions, type Credential, type Recognition } from '@/data/portfolio';
+
+function RecognitionCard({ recognition }: { recognition: Recognition }) {
+  return <article className="recognition-card" aria-labelledby={`${recognition.slug}-title`}>
+    <a className="recognition-image-link" href={recognition.image.src} target="_blank" rel="noopener noreferrer" aria-label={`View full-size recognition image: ${recognition.title}, ${recognition.dateLabel}`}>
+      <Image src={recognition.image.src} width={recognition.image.width} height={recognition.image.height} alt={recognition.image.alt || `${recognition.organization} recognition for Faizan Yousaf`} sizes="(max-width: 980px) 92vw, 440px" />
+    </a>
+    <div className="recognition-copy">
+      <div className="recognition-kicker"><Trophy size={22} aria-hidden="true" /><span>EMPLOYER RECOGNITION</span></div>
+      <div className="recognition-meta"><strong>{recognition.organization}</strong><time dateTime={recognition.month}>{recognition.dateLabel}</time></div>
+      <h3 id={`${recognition.slug}-title`}>{recognition.title}</h3>
+      <p>{recognition.description}</p>
+      <div className="recognition-actions">
+        <a href={recognition.sourceUrl} target="_blank" rel="noopener noreferrer">View Deaimer announcement <ArrowUpRight size={16} aria-hidden="true" /></a>
+        {recognition.repostUrl && <a href={recognition.repostUrl} target="_blank" rel="noopener noreferrer">View my LinkedIn repost <ArrowUpRight size={16} aria-hidden="true" /></a>}
+        <a href={recognition.image.src} target="_blank" rel="noopener noreferrer">View full image</a>
+      </div>
+    </div>
+  </article>;
+}
 
 function CertificateCard({ credential: c }: { credential: Credential }) {
   return <article className="certificate">
@@ -19,9 +38,10 @@ export function Credentials() {
   return <section className="credentials-section section-pad" id="credentials" aria-labelledby="credentials-title">
     <div className="container">
       <div className="section-heading section-heading-split">
-        <div><div className="section-kicker"><span className="section-count">04</span> LEARNING & MILESTONES</div><h2 id="credentials-title">Still <span className="section-heading-accent">learning.</span> Always.</h2></div>
-        <p>Machine learning and NLP coursework, internship certificates and a nationally administered competency assessment.</p>
+        <div><div className="section-kicker"><span className="section-count">04</span> AWARDS & CREDENTIALS</div><h2 id="credentials-title">Learning & <span className="section-heading-accent">recognition.</span></h2></div>
+        <p>Employer recognition, machine learning and NLP coursework, internship certificates and a nationally administered competency assessment.</p>
       </div>
+      <div className="recognition-list">{recognitions.map(recognition => <RecognitionCard key={recognition.slug} recognition={recognition} />)}</div>
       <div className="credentials-layout">
         <div className="achievement-card">
           <div className="achievement-top"><div className="achievement-icon"><Medal size={27}/></div><span>HEC · 2026</span></div>

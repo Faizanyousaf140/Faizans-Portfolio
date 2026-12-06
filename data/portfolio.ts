@@ -401,6 +401,31 @@ export const skills = [
   { title: 'Testing & delivery', tags: ['Docker', 'Linux', 'pytest', 'Git', 'Jenkins', 'API Testing'] },
 ];
 
+export interface Recognition {
+  slug: string;
+  title: string;
+  organization: string;
+  month: string;
+  dateLabel: string;
+  description: string;
+  image: PortfolioImage;
+  sourceUrl: string;
+  repostUrl?: string;
+}
+
+export const recognitions: Recognition[] = [
+  {
+    slug: 'deaimer-employee-of-the-month-november-2026',
+    title: 'Employee of the Month',
+    organization: 'Deaimer',
+    month: '2026-11',
+    dateLabel: 'November 2026',
+    description: 'Recognized for engineering quality, consistent delivery, and contributions to software engineering and AI evaluation at Deaimer.',
+    image: { src: '/recognition/deaimer-employee-of-the-month-november-2026.webp', width: 800, height: 800, alt: 'Deaimer Employee of the Month announcement featuring Faizan Yousaf and recognizing his software engineering and AI evaluation contributions' },
+    sourceUrl: 'https://www.linkedin.com/posts/deaimer_employeeofthemonth-teamdeaimer-employeerecognition-activity-7534147411213115392-8WQa',
+  },
+];
+
 export interface Credential {
   name: string; provider: string; date: string; label: string; image: PortfolioImage; url?: string;
 }

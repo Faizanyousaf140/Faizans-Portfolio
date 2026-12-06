@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "profilePortrait": {
     "path": "public/images/faizan-blue-portrait.webp",
     "source": "Owner's faizan_Bg_blue.png, matching the attached blue-background portrait",
@@ -168,6 +168,11 @@
       "path": "public/certificates/skillify-zone-internship.webp",
       "source": "Owner's old portfolio asset: skiillify zone internship.jpg",
       "description": "Completion certificate, 10 July–10 August 2025."
+    },
+    {
+      "path": "public/recognition/deaimer-employee-of-the-month-november-2026.webp",
+      "source": "https://www.linkedin.com/posts/deaimer_employeeofthemonth-teamdeaimer-employeerecognition-activity-7534147411213115392-8WQa",
+      "description": "Original Deaimer announcement artwork for Faizan Yousaf, retrieved on 6 December 2026. Full 800 x 800 image converted to WebP at quality 90 with metadata stripped and original proportions preserved. The owner supplied November 2026 as the award month; the official post verifies the recipient and recognition."
     }
   ],
   "retiredConcepts": [
