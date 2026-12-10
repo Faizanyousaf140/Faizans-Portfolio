@@ -77,7 +77,7 @@ PostHog runs only in production when configured. Its key and host are saved as e
 
 - `public/companies/` and `public/research/`: Deaimer logo and original article covers.
 - `public/recognition/`: original Deaimer Employee of the Month announcement artwork, with responsive display and a full-size image link. Source and award-month attribution are recorded in the content audit and asset-provenance manifest.
-- `public/Faizan_Yousaf_Software_Engineer.pdf`: reviewed one-page CV, reconciled with the site on 30 November 2026. It balances AI/ML and full-stack development with agentic AI, tool calling and coding-agent evaluation experience. It uses the confirmed Deaimer title and July 2026 joining date, certificate dates and concurrent part-time context, and retains the owner's approved phone number and all 18 hyperlinks. `/resume.pdf` is a compatibility URL with identical bytes.
+- The Download CV menu offers four one-page PDFs in `public/`: Full-Stack & AI Software Engineer, AI/ML & NLP/LLM Engineer, Software QA Engineer, and DevOps Engineer. The compatibility URL /resume.pdf serves the full-stack version.
 
 Project and certificate images use `{ src, width, height }` in `data/portfolio.ts` to preserve their original proportions. Project images fill the card width, captions and artwork labels sit below them, and each image opens at full size. The project archive uses two columns on larger screens and one on phones. Certificate and HEC previews also use their natural proportions.
 

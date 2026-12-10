@@ -9,6 +9,7 @@ const options = [
   { label: 'Full-Stack & AI Software Engineer CV', href: profile.resume },
   { label: 'AI/ML & NLP/LLM Engineer CV', href: '/Faizan_Yousaf_AI_ML_NLP_LLM.pdf' },
   { label: 'Software Quality Assurance (QA) Engineer CV', href: '/Faizan_Yousaf_SQA_Engineer.pdf' },
+  { label: 'DevOps Engineer CV', href: '/Faizan_Yousaf_DevOps_Engineer.pdf' },
 ];
 
 export function CvDropdown({ onDownload }: { onDownload?: () => void }) {
