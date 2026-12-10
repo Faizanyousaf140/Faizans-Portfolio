@@ -37,7 +37,7 @@ export function Experience() {
       </div>
       <div className="education-strip">
         <div className="education-symbol"><Image src="/education/fast-nuces.webp" alt="FAST National University of Computer and Emerging Sciences logo" width={64} height={64} sizes="(max-width: 520px) 44px, 64px" /></div>
-        <div><span className="education-label">EDUCATION</span><h3>BS Computer Science <span>· FAST-NUCES</span></h3><p>Chiniot–Faisalabad Campus · August 2022 – June 2026</p></div>
+        <div><span className="education-label">EDUCATION</span><h3>BS Computer Science <span>· FAST-NUCES</span></h3><p>August 2022 – June 2026</p></div>
         <div className="education-grade"><span>CGPA</span><strong>3.33<span> / 4.00</span></strong></div>
         <a className="education-link" href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="View education on LinkedIn"><ArrowUpRight size={21}/></a>
       </div>

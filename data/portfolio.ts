@@ -39,7 +39,7 @@ export const profile = {
   shortName: 'Faizan Yousaf',
   role: 'AI/ML Engineer · Full-Stack Developer',
   jobTitle: 'Software Engineer — AI Evaluation',
-  location: 'Faisalabad, Pakistan',
+  location: 'Pakistan',
   email: 'faizanyousaf140@gmail.com',
   github: 'https://github.com/Faizanyousaf140',
   linkedin: 'https://www.linkedin.com/in/faizan-yousaf1/',
@@ -259,12 +259,12 @@ export const projects: Project[] = [
     github: 'https://github.com/Faizanyousaf140/matacs-th-2026-02', visual: 'triage',
   },
   {
-    slug: 'agentqa-cloud', name: 'AgentQA Cloud', eyebrow: 'CURRENTLY BUILDING',
+    slug: 'agentqa-cloud', name: 'AgentQA Cloud', eyebrow: 'QA / TEST AUTOMATION',
     category: 'Testing', status: 'In development',
-    description: 'A software-testing workspace for requirements, documents and test cases.',
-    detail: 'Phase-one prototype includes Django REST APIs, project isolation, document ingestion, human-reviewed test cases and a Next.js dashboard. RAG and agentic automation are planned, not shipped.',
+    description: 'Extracts requirements from documents, drafts test cases and runs approved checks against a bundled demo application.',
+    detail: 'Phases 1, 2A–2C and 3 run locally in Docker Compose. Reviewers can trace requirements to source passages, approve a pytest or Playwright check, and inspect logs and screenshots. Local verification passed 181 backend and 11 browser tests. Live-model evaluation, AWS validation and a hosted CI run are pending.',
     stack: ['Django REST', 'Next.js', 'TypeScript', 'PostgreSQL', 'pytest'],
-    visual: 'agent',
+    github: 'https://github.com/Faizanyousaf140/agentqa-cloud', visual: 'agent',
   },
 ];
 
