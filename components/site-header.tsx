@@ -1,8 +1,8 @@
 'use client';
 
+import { CvDropdown } from '@/components/cv-dropdown';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { profile } from '@/data/portfolio';
 import { ThemeToggle } from '@/components/theme-toggle';
 
 const nav = [
@@ -21,7 +21,8 @@ export function SiteHeader() {
   useEffect(() => {
     if (!open) return;
     function closeOnEscape(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
+      if (event.key === 'Escape' && !event.defaultPrevented) {
+        if (event.target instanceof Element && event.target.closest('#mobile-nav details[open]')) return;
         setOpen(false);
         toggleRef.current?.focus();
       }
@@ -54,7 +55,7 @@ export function SiteHeader() {
       </div>
       {open && <nav id="mobile-nav" className="mobile-nav" aria-label="Mobile navigation">
         {nav.map(item => <a key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.text}<ArrowUpRight size={16}/></a>)}
-        <a href={profile.resume} download="Faizan_Yousaf_Software_Engineer.pdf" onClick={() => setOpen(false)}>Download résumé <ArrowUpRight size={16}/></a>
+        <CvDropdown onDownload={() => setOpen(false)} />
       </nav>}
     </header>
   );

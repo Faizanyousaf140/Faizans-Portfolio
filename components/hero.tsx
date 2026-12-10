@@ -1,3 +1,4 @@
+import { CvDropdown } from '@/components/cv-dropdown';
 import Image from 'next/image';
 import { ArrowDownRight, ArrowUpRight, Github, Linkedin, MapPin, Sparkles } from 'lucide-react';
 import { facts, profile } from '@/data/portfolio';
@@ -14,7 +15,7 @@ export function Hero() {
           <p className="hero-lede">I build <strong>full-stack applications and AI/ML systems</strong>, from Next.js interfaces and Python APIs to <strong>NLP, RAG and model fine-tuning</strong>. At Deaimer, I also contribute coding tasks and evaluation harnesses for AI agents.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={18}/></a>
-            <a className="button button-outline" href={profile.resume} download="Faizan_Yousaf_Software_Engineer.pdf">Download résumé <ArrowUpRight size={16}/></a>
+            <CvDropdown />
           </div>
           <div className="hero-socials">
             <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><Github size={18}/></a>
